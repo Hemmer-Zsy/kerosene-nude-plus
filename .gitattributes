@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png binary
+# Preserve the upstream notices and the verified source snapshot exactly.
+/LICENSE -text
+LICENSES/** -text
+sdk/** -text
+src/** -text
+include/** -text
+build.ps1 -text
+tests/*.cpp -text
+tests/*.ps1 -text

@@ -1,0 +1,70 @@
+Nude Plus 1.0
+Licenses / 许可说明
+
+Copyright (c) 2026 Hemmer-Zsy and Nude Plus contributors
+SPDX-License-Identifier: GPL-3.0-or-later
+
+English
+-------
+Nude Plus is free software. You can redistribute it and modify it under
+the GNU General Public License as published by the Free Software Foundation,
+either version 3 of the License or, at your option, any later version.
+See LICENSE for the complete terms, including the warranty disclaimer.
+
+The matching source archive for this release includes the build script.
+Keep the copyright notices and license texts with redistributed copies.
+See CREDITS.txt for the sources and changes made for this release.
+
+中文
+----
+Nude Plus 是自由软件。你可以按照自由软件基金会发布的《GNU 通用公共许可证》
+第 3 版或你选择的任何后续版本重新分发和修改它。完整条款及免责声明见 LICENSE。
+
+本版本对应的源码包包含构建脚本。再分发时请保留版权声明及许可原文。
+上游来源与本版改动见 CREDITS.txt。
+
+Upstream material / 上游材料
+-----------------------------
+Upstream contributions retain their own notices and terms.
+上游材料各自保留原有声明与许可条款。
+
+BBC Mods / fxceless and contributors
+    GPL-3.0-or-later
+    LICENSES/BBC-LICENSE.txt
+    The BBC manifests specify version 3 or later.
+    BBC 项目及相关模块的清单均明确指定第 3 版或后续版本。
+    https://github.com/fxceless/bbc-mods
+
+Kerosene 0.14.0-alpha
+    Copyright (c) 2026 ACDevkit and the Kerosene contributors (https://github.com/ACDevkit/Kerosene, https://kerosene.gg)
+    MIT
+    LICENSES/Kerosene-LICENSE.txt
+
+ViceHook SDK 0.20.0
+    Copyright (c) 2026 Ethan Aldrich
+    MIT
+    LICENSES/ViceHook/LICENSE
+    LICENSES/ViceHook/NOTICE.md
+    https://github.com/0x000NULL/vicehook/releases/tag/v0.20.0
+
+    The full upstream notice also describes other ViceHook distributions.
+    Nude Plus uses the SDK headers and import definitions. The ViceHook
+    runtime and its other plugins are distributed separately.
+    上游声明也涵盖 ViceHook 的其他发行内容。Nude Plus 使用 SDK 头文件和
+    导入定义，ViceHook 运行库及其其他插件由上游另行提供。
+
+GTA VI NativeDB / ScriptHook VI
+    CC BY 4.0
+    https://creativecommons.org/licenses/by/4.0/
+    https://github.com/modpapi/scripthook-vi
+    Commit 505c54a, nativedb/db/1794606036/native_table_full.json
+
+    ViceHook adapted the names, IDs and signatures into C++ wrappers.
+    The source package includes these wrappers in sdk/vicehook/inc/natives.h.
+    See LICENSES/ViceHook/NOTICE.md for the database attribution.
+    ViceHook 将数据库中的名称、标识符和签名转换为 C++ 封装。
+    源码包中的对应文件为 sdk/vicehook/inc/natives.h。
+    数据库署名详见 LICENSES/ViceHook/NOTICE.md。
+
+These licenses grant no rights to the game, its assets or trademarks.
+上述许可不授予游戏本体、游戏资源或商标的相关权利。

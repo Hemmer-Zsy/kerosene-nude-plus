@@ -1,0 +1,86 @@
+Copyright (c) 2026 Hemmer-Zsy and Nude Plus contributors
+SPDX-License-Identifier: GPL-3.0-or-later
+Maintainer: @Hemmer-Zsy (https://github.com/Hemmer-Zsy)
+
+Nude Plus 1.0
+-------------
+Kerosene wardrobe addon. Project contributions include NPC body matching,
+outfit restoration, size profiles, the addon menu and localization.
+
+全裸优化 1.0 的项目改动包括 NPC 部件匹配、原装恢复、尺寸档案、扩展菜单和本地化。
+
+Kerosene 0.14.0-alpha
+---------------------
+Copyright (c) 2026 ACDevkit and the Kerosene contributors (https://github.com/ACDevkit/Kerosene, https://kerosene.gg)
+
+Kerosene supplied the addon interface and the foundation for the wardrobe,
+MetaPed, character looks and body controls. The model registry and wardrobe
+keys are derived from Kerosene data. We thank the following contributors
+for work documented in Kerosene's source and credits.
+
+扩展接口、衣柜、MetaPed、角色外观及体型控制以 Kerosene 为基础。模型登记表
+和衣柜键值由其数据生成。感谢 Kerosene 源码和致谢中列出的以下贡献者。
+
+    NaVAWU                 Addon interface / 扩展接口
+    xuanwoa                Translation system and Chinese / 翻译系统及中文
+    arcalone, nvianin      Wardrobe operations / 服装操作
+    D-E-N-U                Outfit collections / 成套服装处理
+    dschmidt10             Character looks / 角色外观
+    Syarx                  Wardrobe reads and body layers / 服装读取与身体分层
+
+BBC Mods
+--------
+fxceless and the BBC Mods contributors
+https://github.com/fxceless/bbc-mods
+
+We adapted item and variant identifiers, wardrobe categories and appearance
+matching data for C++. The 613 entries in src/nudeplus_data.inc come from
+mods/intimacy/src/female_skin_table.rs. The source modules are listed below.
+
+我们将物品和变体标识、服装分类及外观匹配数据适配到 C++。
+src/nudeplus_data.inc 的 613 条记录来自 mods/intimacy/src/female_skin_table.rs。
+相关上游模块如下。
+
+    mods/intimacy           0.1.17   VISF
+    mods/vi-body            1.4.3    VI CBBE and body-core
+    mods/undress-wardrobe   1.0.4    Wardrobe
+
+ViceHook SDK 0.20.0
+-------------------
+Copyright (c) 2026 Ethan Aldrich
+https://github.com/0x000NULL/vicehook/releases/tag/v0.20.0
+
+The SDK headers and import definitions come from Kerosene's bundled
+ViceHook SDK. ViceHook generated its native wrappers from the GTA VI
+NativeDB maintained by the ScriptHook VI project. See LICENSES.txt.
+
+SDK 头文件和导入定义取自 Kerosene 随附的 ViceHook SDK。ViceHook 根据
+ScriptHook VI 项目的 GTA VI NativeDB 生成原生函数封装。详见 LICENSES.txt。
+
+Research acknowledged by Kerosene / Kerosene 所致谢的研究工作
+--------------------------------------------------------------
+    Modmee, Modmee Character Editor
+    Body control methods / 体型控制方法
+    https://github.com/Modmee/modmee-character-editor
+
+    KLVS and Z-ROX
+    Body-control data structures, setters and bone lookup
+    体型控制的数据结构、写入方法及骨骼查找
+
+    holdmysocks, SixNG / TheoBIET, OpenVI
+    Body-control names / 体型控制项名称
+
+    Sweet-Victory, Protagonist Swap Mod
+    Character appearance routines / 角色外观处理流程
+    https://github.com/Sweet-Victory/protagonist-swap-mod
+
+    DurtyFree, GTA VI data dumps
+    Model body categories from peds.json / peds.json 中的模型体型分类
+    https://github.com/DurtyFree/gta-vi-data-dumps
+
+    worldsmithh, worldsmith
+    Wardrobe layer selection / 服装分层选择
+
+Nude Plus is an independent project. The names above credit prior work
+and do not imply endorsement.
+Nude Plus 是独立项目。以上署名用于致谢，不代表上游作者为本项目背书。
